@@ -121,6 +121,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
